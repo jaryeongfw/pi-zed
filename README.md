@@ -101,7 +101,7 @@ Add to `~/.config/zed/settings.json`:
 - **Extension cards** — custom entries drawn by an extension entry renderer (`pi.registerEntryRenderer`, e.g. llm-router's per-query card with tier, model, thinking and usage) are shown as a notice after the turn and when a session is loaded. Each card ends with a short preview of the query it answers (`› "…"`), taken from the conversation at display time and never stored in the entry; `/router status` and `/router stats` work as notices; the status line appears in `/session`
 - Context usage / cost (`usage_update`), image prompts
 
-Not supported: tool permission prompts (pi runs tools without asking, as in the TUI), session fork / rename from Zed (Zed 1.27 doesn't send `session/fork` / `session/set_title` to external agents), ACP subagent threads (behind a Zed beta flag).
+Not supported: tool permission prompts (pi runs tools without asking, as in the TUI), session fork / rename from Zed (Zed 1.32 doesn't send `session/fork` / `session/set_title` to external agents), ACP subagent threads (Zed 1.31+ supports them; pi subagents are still shown as regular tool calls).
 
 ## License
 

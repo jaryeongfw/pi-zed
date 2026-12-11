@@ -22,6 +22,8 @@ const zedCaps = {
   auth: { terminal: true },
   session: { configOptions: { boolean: {} }, compaction: {}, notices: {} },
   elicitation: { form: {}, url: {} },
+  subagents: {},
+  plan: {},
   _meta: { terminal_output: true, "terminal-auth": true },
 };
 
